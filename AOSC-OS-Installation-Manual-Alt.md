@@ -19,7 +19,7 @@ Download a small Linux system image ("Live CD image ISO"). If you do not have a 
 
 Insert the USB drive into your machine. The device will be noticed by the running OS. Use `lsblk` command to get the device path (e.g. `/dev/sdb`) of the USB drive.
 
-Suppose that the Live CD image has been downloaded to the current working directory and is named `LiveCD.iso`. Use `sudo dd if=LiveCD.iso of=/dev/sdb bs=4M status=progress` to burn the disk image to the USB drive. Remember to replace `/dev/sdb` to the actual path of your USB drive.
+Suppose that the Live CD image has been downloaded to the current working directory and is named `LiveCD.iso`. Use `sudo dd if=LiveCD.iso of=/dev/sdb bs=4M status=progress` to burn the disk image to the USB drive. Remember to replace `/dev/sdb` with the actual path of your USB drive.
 
 If the command above does not produce any error, you may continue.
 
