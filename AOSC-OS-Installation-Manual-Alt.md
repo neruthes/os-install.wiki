@@ -15,7 +15,7 @@ We take several steps:
 
 You need a running OS before everything. It can be Linux, Mac OS X, Windows, or something else (e.g. FreeBSD). This manual supposes that you are running Linux already.
 
-Download a small Linux system image ("Live CD image ISO"). If you do not have a specific choice in mind already, you may want [Gentoo Live CD](https://gentoo.org/downloads/) or [GParted Live](https://gparted.org/livecd.php). The Gentoo Live CD image is medium-sized, and contains necessary tools to install AOSC OS. GParted Live is larger by about 50%, but offers a graphical interface which allows better experience when editing partitions.
+Download a small Linux system image ("Live CD image ISO"). If you do not have a specific choice in mind already, you may want [Gentoo Live CD](https://gentoo.org/downloads/) or [GParted Live](https://gparted.org/livecd.php). Gentoo Live CD image is medium-sized, and contains necessary tools to install AOSC OS. GParted Live is larger by about 50%, but offers a graphical interface which allows better experience when editing partitions.
 
 Insert the USB drive into your machine. The device will be noticed by the running OS. Use `lsblk` command to get the device path (e.g. `/dev/sdb`) of the USB drive.
 
